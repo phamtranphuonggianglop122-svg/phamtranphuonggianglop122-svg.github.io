@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Portfolio thiết kế thời trang của Nguyễn Hoàng Thu Hà — 2026.">
+<meta property="og:title" content="Thu Hà — Portfolio 2026">
+<meta property="og:description" content="Portfolio thiết kế thời trang của Nguyễn Hoàng Thu Hà.">
+<meta property="og:image" content="assets/img/avatar.webp">
+<meta name="theme-color" content="#05030a">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<title>Thu Hà — Portfolio 2026 · Cosmos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&family=Monsieur+La+Doulaise&family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,400;1,500;1,600&family=Pirata+One&family=Unbounded:wght@200;300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/images.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="lock">
+<div class="fallbg"></div>
+<canvas id="gl"></canvas>
+<canvas id="fx"></canvas>
+<div class="prog" id="prog"></div>
+
+<div id="loader"><div class="mono t">Đang khởi tạo vũ trụ</div><div class="n" id="ldN">000</div><div class="bar"><i id="ldB"></i></div><div class="mono t" style="opacity:.6">Thu Hà · Portfolio 2026</div></div>
+
+<header class="hud"><div class="brand">THU HÀ <b>✦</b> 2026</div>
+  <nav><a data-to="galaxy">Dự án</a><a data-to="about">Về mình</a><a data-to="contact">Liên hệ</a></nav></header>
+<div class="coord mono" id="coord">RA 14h 07m · DEC +20° 04′ · Thu Hà</div>
+<nav class="rail" id="rail"></nav>
+
+<main>
+ <section class="sec" id="hero" data-name="Khởi đầu"><div class="pin">
+   <svg id="sig" viewBox="0 0 1100 360"><defs><linearGradient id="wg" x1="0" x2="1"><stop offset="0" stop-color="#fff"/><stop offset=".9" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+     <mask id="wipe" maskUnits="userSpaceOnUse"><rect id="wipeR" x="-80" y="-80" width="0" height="560" fill="url(#wg)"/></mask></defs>
+     <g mask="url(#wipe)"><text x="40" y="250">Portfolio</text></g></svg>
+   <div class="sub mono reveal-in"><span>Nguyễn Hoàng <b>Thu Hà</b></span><i></i><span>Fashion Designer</span><i></i><span>2026</span></div>
+   <div class="scroll mono reveal-in"><span>Cuộn để du hành</span><i></i></div>
+ </div></section>
+
+ <section class="sec" id="warp" data-name="Siêu tốc"><div class="pin">
+   <div id="wt"></div>
+   <div class="cap" id="wcap">Một hành trình qua bốn thiên hà thời trang —<br>nơi chất liệu, màu sắc và chuyển động kể chuyện thay lời.</div>
+ </div></section>
+
+ <section class="sec" id="galaxy" data-name="Thiên hà"><div class="pin">
+   <div id="disk"><div class="core"></div></div>
+   <div class="head"><div class="kick mono">Selected work · 2023 — 2026</div><h2 class="h2">Thiên hà <em>tác phẩm</em></h2><p class="lead">Bốn dự án xoay quanh một lõi sáng: cơ thể. Cuộn để bay xuyên qua từng nhánh xoắn và chạm vào từng khung hình.</p></div>
+   <div class="stats"><div><b class="cnt" data-n="4">0</b><span class="mono">Dự án</span></div><div><b class="cnt" data-n="36">0</b><span class="mono">Trang hồ sơ</span></div><div><b class="cnt" data-n="40">0</b><span class="mono">Khung hình</span></div></div>
+ </div></section>
+
+ <div id="projects"></div>
+
+ <section class="sec" id="about" data-name="Về mình"><div class="pin">
+   <div class="portal" id="portal"><div class="glow"></div>
+     <div class="orbit" data-r="1.08" data-t="22" data-sk="Fashion Design,CLO3D,Draping"></div>
+     <div class="orbit" data-r="1.32" data-t="34" data-sk="Procreate,Photoshop,Illustrator,Blender"></div>
+     <div class="orbit" data-r="1.56" data-t="48" data-sk="Rập & may đo,Styling,Fashion film"></div>
+     <div class="cr"><i class="ph I-avatar"></i></div></div>
+   <div class="ab">
+     <div class="kick mono rw">Về mình · About</div>
+     <div class="am rw">About Me</div>
+     <div class="nm rw">Nguyễn Hoàng Thu Hà<small>Thu Hà</small></div>
+     <dl>
+       <dt class="rw">Ngày sinh</dt><dd class="rw">14/07/2004</dd>
+       <dt class="rw">Học vấn</dt><dd class="rw">Cử nhân · Thiết kế thời trang</dd>
+       <dt class="rw">Chuyên ngành</dt><dd class="rw">Thiết kế thời trang (Fashion Design)</dd>
+       <dt class="rw">Kỹ năng</dt><dd class="rw">PS, AI, CLO3D, Procreate, Blender, rập &amp; may đo, styling</dd>
+       <dt class="rw">Định hướng</dt><dd class="rw">Womenswear · Fashion film · Thiết kế nhân vật số</dd>
+     </dl>
+   </div>
+ </div></section>
+
+ <section class="sec" id="contact" data-name="Liên hệ"><div class="pin">
+   <div class="kick mono">Liên hệ · Contact</div>
+   <div class="big">Cùng tạo nên<br><em>vì sao</em> tiếp theo</div>
+   <a class="mag" id="mail" href="mailto:hello@thuha.design">hello@thuha.design <span>↗</span></a>
+   <div class="links mono"><a href="#">Instagram</a><a href="#">Behance</a><a href="#">LinkedIn</a><a href="#">Tải CV (PDF)</a></div>
+   <div class="foot mono"><span>© 2026 Nguyễn Hoàng Thu Hà</span><a id="toTop">Về điểm khởi đầu ↑</a></div>
+ </div></section>
+</main>
+
+<svg width="0" height="0" style="position:absolute"><filter id="pencil"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="1" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.6"/></filter></svg>
+<script src="js/main.js" defer></script>
+</body>
+</html>
